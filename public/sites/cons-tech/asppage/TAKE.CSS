@@ -1,0 +1,405 @@
+.LINKTOP {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #000000;
+	text-decoration: none;
+}
+
+.LINKTOP1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+
+.txtfieldmatter {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #000000;
+	text-decoration: none;
+}
+
+
+.txtfieldmatter1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #000000;
+	text-decoration: none;
+}
+
+
+.txtfieldwhite10 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-style: normal;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+
+.txtfields {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #000000;
+	text-decoration: none;
+}
+
+
+.txtfields1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+	text-decoration: none;
+}
+
+.txtfields2 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-style: normal;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.txtfields3 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+
+
+.txtfieldsbold {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #000000;
+	font-weight: bold;
+}
+
+.txtfieldshead {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #ffffff;
+}
+
+.txtfieldshead1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	
+	color: #000000;
+}
+
+
+.txtfielddomain {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 23px;
+	font-weight: ;
+	color: #E22E00;
+}
+
+
+.txtfieldSlogan {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: BOLD;
+	color: #000000;
+}
+
+
+.txtfieldAboutUs {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	color: #94A200;
+}
+
+.txtfieldAbout {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	color: #000000;
+}
+
+.txtfieldWelcome {
+	font-family: Bankgothic Md BT, Verdana, Arial, Helvetica, sans-serif;
+	font-size: 17px;
+	font-weight: ;
+	color: #000000;
+}
+
+
+.txtfieldmidhead {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	color: #000000;
+}
+
+
+.txtfieldAbout1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-weight: bold;
+	color: #000000;
+}
+
+
+
+
+.txtfieldreadmore {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #94A200;
+}
+
+.overtopmenu {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #000000;
+	text-decoration: none;
+}
+
+.topmenu {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color: #ffffff;
+	text-decoration: none;
+}
+.links {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: blue;
+	color: #0000FF;
+	text-decoration: none;
+}
+
+
+
+.href-out {
+  font-family: Verdana, Arial, sans-serif;
+  cursor: hand;
+  font-size: 12px;
+  color: #000000;
+  font-weight: normal;
+  font-style: italic;
+}
+
+.href-over {
+  font-family: Verdana, Arial, sans-serif;
+  cursor: hand;
+  font-size: 14px;
+  color: #000000;
+  font-weight: bold;
+  font-style: normal;
+  text-decoration: underline;
+}
+
+
+
+.buttonbg {
+	background-image: url(../images/but2.gif);
+}
+
+.buttonbg1 {
+	background-image: url(../images/butbg1.gif);
+}
+
+.buttonbg2 {
+	background-image: url(../images/butbg2.gif);
+}
+
+
+
+.button_over {
+	background-image: url(../images/circle2.gif);
+}
+
+.button1 {
+	background-image: url(../images/aboutus.gif);
+}
+.button_over1 {
+	background-image: url(../images/aboutus1.gif);
+}
+
+
+
+.head_bgleftmid{
+	background-image: url(../images/serarchbutt.gif);
+}
+
+.head_mtop {
+	background-image: url(../images/header.gif);
+}
+
+
+.text_over {
+	font-family:  Verdana, bankgothic Md BT, Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	font-style: normal;
+	color : #BC9A1E;
+}
+
+.text_in {
+	font-size: 14px;
+	color : #ffffff;
+}
+
+
+
+
+.leftmenu {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #006600;
+	text-decoration: none;
+}
+
+a:hover {
+	color:E7CB08
+}
+
+
+.button1 {
+	background-image: url(../images/but1.gif);
+}
+
+.button2 {
+	background-image: url(../images/but.gif);
+}
+
+
+.border {
+	border-left-width: thin;
+	border-left-style: solid;
+	border-left-color: #990099;
+}
+
+.borderleft {
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #636163;
+}
+
+.borderright1 {
+	border-right-width: 1px;
+	border-right-style: solid;
+	border-right-color: #636163;
+}
+
+.borderright2	 {
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #999999;
+	border-right-width: 2px;
+	border-right-style: solid;
+	border-right-color: #999999;
+
+
+
+}
+
+
+.borderleft {
+	border-left-width: 2px;
+	border-left-style: solid;
+	border-left-color: #999999;
+	border-right-width: 1px;
+	border-right-style: solid;
+	border-right-color: #999999;
+	
+	
+   }
+   
+.borderleft2	 {
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #000000;
+
+   
+.bordertop {
+	border-top-width: 1px;
+	border-top-style: solid;
+	border-top-color: #ffffff;
+}
+
+.borderup1 {
+	border-top-width: 1px;
+	border-top-style: solid;
+	border-top-color: #ffffff;
+   }
+
+.borderdown {
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #ffffff;
+   }
+
+
+.borderdown1 {
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+   }
+
+.borderdown2 {
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	border-bottom-color: #999999;
+   }
+.cellborderdown {
+	border-bottom-width: 1px;
+	border-bottom-style: dotted;
+	border-bottom-color: #999999;
+
+
+
+
+
+
+.zmenu{
+
+	background-image: url(../images/links2.gif);
+	height: 24px;
+	width: 80px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color:#000000;
+	topmargin: 1px;
+    
+	}
+	
+					.zmenu1{
+
+	background-image: url(../images/links1.gif);
+	height: 24px;
+	width: 120px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	color:#000000;
+	topmargin: 1px;
+    
+	}
+	
+
+
+
+.button { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; font-style: normal; font-weight: normal; color: #000000; width: 75px; border: #000000; border-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; background-color: #ffffff }
+
+.fields {  font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; font-style: normal; font-weight: normal; color: #000000; border: #000000; border-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; background-color: #ffffff}.borderdot {
+	border: thin dotted #000000;
+}
