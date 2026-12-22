@@ -9,7 +9,7 @@ export default function Footer() {
           <div key={g.title}>
             <p className="mb-3 font-display font-bold text-slate-900 dark:text-white">{g.title}</p>
             {g.links.map(([slug, label]) => (
-              <Link key={slug} href={`/${slug}`} className="block py-1.5 text-sm hover:text-blue-600">{label}</Link>
+              <Link prefetch={false} key={slug} href={`/${slug}`} className="block py-1.5 text-sm hover:text-blue-600">{label}</Link>
             ))}
           </div>
         ))}

@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   turbopack: {
     rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } },
   },
-  experimental: { serverActions: { bodySizeLimit: "4mb" } },
+  experimental: { inlineCss: true, serverActions: { bodySizeLimit: "4mb" } },
   async redirects() {
     return [
       { source: "/aims", destination: "/products", permanent: false },

@@ -1,994 +1,481 @@
 {
- "software-development": [
-  [
-   "img",
-   "/old/images-profile_icon.png"
+  "software-development": [
+    ["img", "/old/images-profile_icon.png"],
+    ["h", "Software Development"],
+    [
+      "p",
+      "We are in the process of development of application software required for different business processes by our clients. We develope diverse set of applications and tools including customised software compatible to any working platform/ environment."
+    ],
+    [
+      "p",
+      "We have developed following Software as our base products to capture the competitive Software Market"
+    ],
+    [
+      "li",
+      "ERP for Production & Operation of Building & Construction Companies."
+    ],
+    ["li", "Package for School Management System."],
+    ["li", "Package for Account Management System."],
+    ["li", "Package for Filling Station."],
+    ["li", "Package for Sales and Marketing Management System."],
+    ["li", "Package for Inventory Management System."],
+    ["li", "Package for HR Management System."],
+    ["li", "Package for Patholab."],
+    ["li", "Package for Indent Management System."],
+    ["li", "Package for Hotel Management System."]
   ],
-  [
-   "h",
-   "Software Development"
+  "desktop-application-development": [
+    ["img", "/old/Gallery-internet-marketing.png"],
+    ["h", "Desktop Application Development"],
+    [
+      "p",
+      "Dev Genie Sostware leverages the best-of-technologies to develop rich, user-friendly and effective Desktop Applications that work offline and run off the web browser. We help you spruce-up your business environment through rich, easy-to-use, easy-to-access, new-generation Desktop Applications Development. Our desktop applications facilitate instant content synchronization, quick file system access and ready management of downloadable content even while working offline."
+    ],
+    [
+      "p",
+      "Applying our industry expertise and technical experience, we develop Desktop Applications that tone-down the complexity of your business processes, improve your performance and accelerate your business productivity. By making complicated and tedious operations simpler, our Desktop Applications help you synchronize important processes and streamline your IT operations in a proper, growth-enhancing manner. Keeping up with the School Management, Cons-Tech our desktop applications are on par with Applications and allow you to enjoy the multifarious features and facilities offered by Dev Genie Software."
+    ],
+    ["h", "Service Highlights"],
+    [
+      "p",
+      "We engage in Designing and Building Desktop Applications that involve Visual Basic development, C# development, VB.NET development, ASP.NET development, Adobe AIR, JAVA Development - Swing and other technologies. Strategically-effective, risk-repellant and easy-to-maintain, our applications facilitate enhancements that are modular to upgrades and changes and hold proof against data thefts or technical mishaps. Our Desktop Applications development spans several platforms and languages."
+    ]
   ],
-  [
-   "p",
-   "We are in the process of development of application software required for different business processes by our clients. We develope diverse set of applications and tools including customised software compatible to any working platform/ environment."
+  "software-maintenance-support": [
+    ["img", "/old/Gallery-internet-marketing.png"],
+    ["h", "Software Maintenance & Support"],
+    [
+      "p",
+      "Now, you can get the optimum level of support and flexible, single-source contract options with Software Support Services - software maintenance for operating systems. Available through our Service Elect offerings for clients who purchase a new System or who want to upgrade their existing operating system levels, this service offers a one-year minimum of software maintenance.*"
+    ],
+    ["h", "Highlights"],
+    ["li", "Access to Dev Genie remote technical software support"],
+    [
+      "li",
+      "Access to updates, new versions and releases of applicable software"
+    ],
+    ["li", "24x7 support option"],
+    ["li", "Processor-based pricing on a per-machine basis"],
+    [
+      "li",
+      "ERP for Production & Operation of Building & Construction Companies."
+    ],
+    ["li", "Package for School Management System."],
+    ["li", "Package for Account Management System."],
+    ["li", "Package for Filling Station."],
+    ["li", "Package for Sales and Marketing Management System."],
+    ["li", "Package for Inventory Management System."],
+    ["li", "Package for HR Management System."],
+    ["li", "Package for Patholab."],
+    ["li", "Package for Indent Management System."],
+    ["li", "Package for Hotel Management System."],
+    [
+      "p",
+      "We are known for the customization of our Software for our Customers according to their requirements and specifications."
+    ]
   ],
-  [
-   "p",
-   "We have developed following Software as our base products to capture the competitive Software Market"
+  "mobile-solutions": [
+    ["img", "/old/Gallery-Mobility-solutions.png"],
+    ["h", "Mobility Solutions"],
+    ["img", "/old/Gallery-mobile-solutions.png"],
+    [
+      "p",
+      "We are Authorized B2B Sales Channel Partner of Samsung Enterprise Mobility Solutions. we offer Wide range of Samsung IT, Mobilty product and services to our corporate customers."
+    ],
+    ["h", "Common Solutions"],
+    ["img", "/old/Gallery-Mobile-Solutions-Security-0-0-0-0.jpg"],
+    ["li", "Security"],
+    [
+      "li",
+      "Consistently reliable mobile security that includes authorization, authentication, VPN, encryption,MDM & more."
+    ],
+    ["img", "/old/Gallery-Messaging-0-0.jpg"],
+    [
+      "li",
+      "Messaging Full-feature business messaging solutions to efficiently and securely administer corporate messaging systems."
+    ],
+    ["img", "/old/Gallery-Unified_Communication_Collaboration-0-0.jpg"],
+    [
+      "li",
+      "Unified Communication & Collaboration The UC&C package integrates real & non-real time mobile business solutions so that you are always connected."
+    ],
+    ["img", "/old/Gallery-Virtualization-0-0.jpg"],
+    [
+      "li",
+      "Virtualization Virtualization solutions with consistent and secure access across multiple devices & networks."
+    ],
+    ["img", "/old/Gallery-Business_Intelligence-0-0.jpg"],
+    [
+      "li",
+      "Business Intelligence Access business intelligence tools anytime, anywhere, and on any device; to make informed decisions."
+    ],
+    ["h", "Industry Solutions"],
+    ["img", "/old/Gallery-Mobile-Solutions-Education-0-1-0.jpg"],
+    ["li", "Education Twenty-first century education tools"],
+    ["img", "/old/Gallery-Mobile-Solutions-Automotive-0-1-0.jpg"],
+    ["li", "Automotive Revolutionising the automotive sector"],
+    ["img", "/old/Gallery-Mobile-Solutions-Healthcare-0-1-0.jpg"],
+    ["li", "Healthcare Patient support made easier"],
+    ["img", "/old/Gallery-Mobile-Solutions-Retail-Hospitality-0-1-0.jpg"],
+    ["li", "Retail & Hospitality Better customer service experience"],
+    ["img", "/old/Gallery-Mobile-Solutions-Transportation-Logistics-0-1-0.jpg"],
+    ["li", "Transportation & Logistics Streamlined industry solution"],
+    ["img", "/old/Gallery-Mobile-Solutions-Others-0-1-0.jpg"],
+    ["li", "Others Create and distribute brochures with no hassle World"],
+    ["h", "Need more Information?"],
+    ["img", "/old/Gallery-ico_contact.gif"],
+    [
+      "p",
+      "Request information about Samsung business products, solutions and services."
+    ],
+    ["p", "We will contact you shortly."],
+    ["p", "Emai ID : amit@devgeniesoftare.com, amit@devgeniesoftware.in"],
+    ["p", "Mobile NI : +91-9717778537"],
+    ["img", "/old/Gallery-Mobile_Solution_Partnership_Program_213-1-0.jpg"],
+    ["h", "Samsung Enterprise Alliance Program"],
+    [
+      "p",
+      "Samsung is your reliable business partner to realize your potential"
+    ],
+    ["p", "Learn More"],
+    ["img", "/old/Gallery-Mobile_Solution_Developers_Program_213-1-0.jpg"],
+    ["h", "Opportunity with Samsung"],
+    [
+      "p",
+      "Samsung Developers is the integrated service for every developer working on content with Samsung"
+    ],
+    ["p", "Learn More"]
   ],
-  [
-   "li",
-   "ERP for Production & Operation of Building & Construction Companies."
+  "IOS-apps-development": [
+    ["h", "IOS Apps Development"],
+    ["p", "/ Pages / IOS Apps Development"],
+    ["h", "Mobile IOS Applications"],
+    [
+      "p",
+      "Businesses are transforming and making entry into the world of mobile phones rather than using computers and you can stay ahead with the help of the best mobile apps developed for your business. It is very vital that your websites are mobile friendly and load easily on mobile for the users, but it will be more impressive if you provide personalized application of your business to have access on their Smartphones or tablets. IPhone is the most used device worldwide and having an iPhone app developed is a brilliant opportunity to earn great profits. Mobile IOS apps that crash or look untrustworthy in their design or layout negatively impact your business and severely affect companyâ€™s reputation. Customers nowadays take mobile IOS apps very seriously and almost only these applications are used instead of websites or modules. The apple devices have been number one in the market since a long time now."
+    ],
+    [
+      "p",
+      "We create meaningful brands through individuality, print and digital experiences for small entrepreneurs all over the world. Matrix Web Studio was begin on the idea of getting back to basicsâ€”working with a handful of artistic people and keeping things sincere, focused and thoughtful. We're enthused by the passion in our clients and we truly concern about seeing them succeed."
+    ],
+    [
+      "p",
+      "Our responsibility is not restricted to creating high-quality websites for you, but we walk an extra mile to support with you in fabricating a brand approach, upgrading your online image and assist you reach out to the international market. We also expand our helping hand for our clients who aim to promote their business online through search engine marketing. We trust in providing a complete uninterrupted solution, whether you go live or print, our fully modified solution are guaranteed to fit in your requirement as well as in your financial plan."
+    ],
+    [
+      "p",
+      "Among many competitors in the field of Web Design and Development services, Matrix strives hard to surpass well in its mission. Most of our clients have been with us. We are very bigheaded of being a customer's-oriented design company, and we look after all our business relations with great care and concentration."
+    ],
+    ["h", "Our History"],
+    [
+      "p",
+      "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse et justo. Praesent mattis commodo augue. Aliquam ornare hendrerit augue"
+    ],
+    ["h", "world's largest"],
+    [
+      "p",
+      "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
+    ],
+    ["h", "45 million domains"],
+    [
+      "p",
+      "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
+    ],
+    ["h", "10 million customers"],
+    [
+      "p",
+      "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
+    ],
+    ["h", "24/7 Support"],
+    [
+      "p",
+      "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
+    ],
+    ["h", "Meet Our Team"],
+    [
+      "p",
+      "You know an amazing web design when you see itâ€¦ but what really makes it work? This session is dedicated to a series of essays, articles and tutorials on the topic of understanding the theory behind great website designs."
+    ],
+    ["h", "Celina John"],
+    ["p", "Manager"],
+    ["h", "Michael Nicholas"],
+    ["p", "Developer"],
+    ["h", "Jessica Christopher"],
+    ["p", "Support"],
+    ["h", "Alexander"],
+    ["p", "Marketing"]
   ],
-  [
-   "li",
-   "Package for School Management System."
+  "Turnkey-projects": [
+    ["img", "/old/Gallery-Turnkey-Projects.png"],
+    ["h", "Turnkey Projects"],
+    ["img", "/old/Gallery-Turnkey-header.png"],
+    [
+      "p",
+      "Dev Genie Software offers turnkey solution for Lead acid battery recycling processes & plant. We are one of the Leading Turnkey Projects Supplier for Lead Smelting & Recycling. Through our turnkey projects we work closely with our customers to fulfill their specific needs for customized packaged solution for them. We are committed to providing tailor-made solutions for processing and recycling of Lead Battery Scrap & Lead Oxide Plant with a special focus on delivering value and effective pollution control. Our solutions meet the complete needs of small to medium scale Lead Processing Units with a range of products and services. Our Plants are targeted at maintaining high levels of Environmental Integrity and Cost competitiveness. Our operations guidelines. Our turnkey services address both technical & regulatory requirements."
+    ],
+    [
+      "p",
+      "We are a global Leader in Smelting solution provider & provide Technology and Solutions for Lead Smelting, Lead Refining, Lead Alloying and Lead Oxides Manufacturing & Processing. We do everything from start to finish to ensure the customer's project is a success. As a supplier of both equipment & services we are well positioned to know what a customer's need are & what is needed to supply it. Nothing is left out & nothing gets added they don't need."
+    ]
   ],
-  [
-   "li",
-   "Package for Account Management System."
+  "website-design-development": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Website Design & Development"],
+    [
+      "p",
+      "The first step in developing a Web site is determining the best way to display company information and the most effective way of navigation. This includes the creation of a site map (story-board) showing all the pages and links that will make up the Web site."
+    ],
+    [
+      "p",
+      "Our design team will create a Web site that is attractive and visitor-friendly with quality graphics that load quickly. It will be easy to navigate with meaningful, well-organized content. Your new site will make visitors want to stay and will prompt them to take the action you want them to take (such as purchasing your products or valuing your image)."
+    ],
+    ["h", "Graphic Design and Scanning"],
+    [
+      "p",
+      "The World Wide Web is a colorful graphic medium with limitless artistic possibilities. We provide professional graphic design services for every Web site. Our graphic designers incorporate your company logo, trademark, or symbol, and reflect your company image."
+    ],
+    [
+      "p",
+      "We also create custom graphics including animated images that will give each site a unique theme. Artwork such as existing images, logos and pictures are scanned from any existing materials such as brochures, photographs, or catalogs, and then converted into a Web-browser compatible format for display in the HTML files. If required, these are digitally enhanced to improve its appearance. All graphics are compressed for faster download time."
+    ],
+    [
+      "p",
+      "Interaction with your visitors is what separates brochure web sites from the sites that are integrated with your business processes. To add interactivity to your Web pages, we use JavaScript and CGI programming, Auto Responders and E-mail Lists, which perform a variety of functions ranging from simple pop-up windows to response forms to virtual store-fronts with ordering forms."
+    ],
+    [
+      "p",
+      "You have time-critical messages for your customers: sales, meetings, presentations, and you need a dynamic way to get them posted.Our primary target market is small to medium-sized businesses, and our mission is to help you develop, design, promote, and maintain your web site. From custom graphic design and business logos, to secure eCommerce, brochure sites, online multimedia features, Flash animated web sites, search engine registration and positioning, and much more."
+    ],
+    [
+      "p",
+      "Not sure how to take your business onto the internet? Need help figuring out how to take your existing web site to the next level? DGST can help you plan your internet strategy and prepare you for an internet activated business."
+    ],
+    [
+      "p",
+      "DGST with it's team of dedicated, experienced and creative professionals in the field of designing, multimedia and programming are capable of delivering the best."
+    ],
+    ["p", "Our website designing and development charges are as under"],
+    ["li", "Home Page : Rs. 3500 / US $70 (Semi Dynamic)"],
+    ["li", "Subsequent Page : Rs.1000/ US $20 (Semi Dynamic)"],
+    ["li", "Or Any Package you choose."],
+    ["li", "Page refers to an A4 size page."],
+    ["li", "All texts and graphics has to provided by the clients."],
+    [
+      "li",
+      "To contact us about any of the above services please e-mail info@dgstonline.com, or complete one of our online Enquiry forms."
+    ]
   ],
-  [
-   "li",
-   "Package for Filling Station."
+  "custom-website-design": [
+    ["img", "/old/Gallery-e-comm1.png"],
+    ["h", "Custom Website Design"],
+    ["li", "Custom blog Designing"],
+    [
+      "li",
+      "WordPress Installation , Configuration, Implementation and Manual Documentation."
+    ],
+    ["li", "Customizing Wordpress Themes and Templates Development"],
+    ["li", "Wordpress Data Migration from other Platforms"],
+    ["li", "Migration from other blogging systems to WordPress"],
+    ["li", "Wordpress Blog using WordPress Framework"],
+    ["li", "Wordpress CMS sites using WordPress Framework"],
+    [
+      "li",
+      "Wordpress Plug-in / Modules / Components implementation, Modification and Development"
+    ],
+    ["li", "WordPress Multi user and Corporate Blogging"],
+    ["li", "Wordpress: Social Networking Integration"],
+    ["li", "Wordpress: E-Commerce Development & Integration"],
+    ["li", "WordPress server and domain migration"],
+    ["li", "WordPress upgrades"],
+    ["li", "WordPress MU installation"],
+    ["li", "Install the latest version of WordPress to use as a Blog or CMS"],
+    ["li", "Creation of a database for use by WordPress"],
+    ["li", "Install advanced Ping list"],
+    ["li", "WordPress SEO services"],
+    ["li", "Set up your permalinks to improve SEO of your site"],
+    [
+      "li",
+      "Install a robots.txt file to guide search engine spiders indexing your site"
+    ],
+    ["h", "Drupal Development"],
+    [
+      "p",
+      "Drupal is an open source web content management system used by numerous organizations ranging from Enterprises and Goverments to Media Companies, Non-Profits and SMB's. We provide full development services that include: Planning and Discovery, Wireframe creation, creative design, development, site theming and support services. We have built a numerous large scale Drupal sites and have expertise in ensuring that a Drupal site can handle large volumes of traffic."
+    ],
+    ["h", "Custom Joomla Development"],
+    [
+      "p",
+      "Our custom development involves (but is not limited to) integrating popular Joomla extensions like omsocial, K2, ommunity Builder, or any third party extensions. We can also integrate any bespoke unctionalities, if you need"
+    ],
+    ["h", "Joomla Maintenance Services"],
+    [
+      "p",
+      "Our portfolio of Maintenance services includes but is not restricted to, setting up and maintaining Joomla.We can also help you to upgrade to an enhanced version. Our service portfolio also includes carrying regular audits, bug fixing and trouble shooting, to ensure performance optimization."
+    ],
+    ["h", "PSD To Joomla Template"],
+    [
+      "p",
+      "We can convert any of your design layout to a Joomla Template of your choice. We deliver pixel perfect templates and all our conversions are W3C compliant and tested for cross browser compatibility. What is more, we accept all design formats ( PNG, PSD, AI, JPG)."
+    ]
   ],
-  [
-   "li",
-   "Package for Sales and Marketing Management System."
+  "content-managment": [
+    ["img", "/old/Gallery-e-comm1.png"],
+    ["h", "Content Management"],
+    ["li", "Custom blog Designing"],
+    ["li", "Wordpress: E-Commerce Development & Integration"]
   ],
-  [
-   "li",
-   "Package for Inventory Management System."
+  "e-commerce-solutions": [
+    ["img", "/old/Gallery-e-comm1.png"],
+    ["h", "Ecommerce Solutions"],
+    [
+      "p",
+      "Computer-based information technologies, especially emphasis upon process, system and code has enabled business models and processes to perceive that they too function as forms or subsets of Information Technology (IT). Today, everyone is looking towards owning a computer and internet to aid their business processes. One such example is e-commerce."
+    ],
+    [
+      "p",
+      "E-commerce is a business solution where buying and selling of product or a service is conducted over electronic systems and Internet. Prime focus of any e-commerce website is \"Online sales\", sale of products and services. The biggest advantages being comfort, choice, reach ability and competitive pricing. E-commerce website development and ecommerce services in India has made business so simple that, today I can start a business from my home and I can reach a client in any part of the world and provide my service with ease. All that we need is an e-commerce site."
+    ],
+    [
+      "p",
+      "Doft me based out of India has been in the fore front, in continuously improving the way e-commerce sites and e-commerce solutions are developed and deployed. We can proudly boast that if e-commerce today in India has gained so much of value and momentum, definitely there is a formidable contribution of Doft me. Doft me continuously keep on exploring latest trends in global online shopping, ecommerce web designs, ecommerce services, assimilate these concepts and put them into practice whenever and wherever it is possible. Urbanization and globalization in Indian metros like New Delhi, Chennai, Mumbai, Pune, Kolkata, Bangalore and about to be metros like Ahmedabad, Cochin, has lead many a business houses to take up the path of e-commerce. Be it fresh fruits, vegetables, groceries, music, or for that matter any lifestyle product. The acceptance for this model has been instant and people welcomed the practice with a red carpet, the reason is quite satisfactory too, it is saving their time, economy(both for customer and supplier) and on road traffic too."
+    ]
   ],
-  [
-   "li",
-   "Package for HR Management System."
+  "payment-gateway": [
+    ["img", "/old/Gallery-e-comm1.png"],
+    ["h", "Payment option"],
+    ["h", "Payment By Bank Account Transfer"],
+    [
+      "p",
+      "For customers in India Dev Genie Software prefers payment to our SBI / VIJAYA Bank account."
+    ],
+    [
+      "p",
+      "Now you will be able to pay your Account Fee from any of the SBI / VIJAYA Bank branch near to you to our Account [You need not have an account in SBI / VIJAYA Bank]. Please pay as Cash / Cheque or DD to SBI VIJAYA Bank Account."
+    ],
+    [
+      "p",
+      "Note: Once payment is remitted, please make sure you send mail to info@dgstonline.com or create a ticket in the memberâ€™s area or SMS/call."
+    ],
+    ["img", "/old/Gallery-sbi-bank.png"],
+    ["p", "A/C No: ....................................../"],
+    ["p", "Account Name: Dev Genie Software"],
+    ["p", "Branch : Mayur Vihar New Delhi (India)"],
+    ["p", "IFSC Code : SBI.............................../"],
+    ["img", "/old/Gallery-vijay-bank-logo.jpg"],
+    ["p", "A/C No: 604800301000187"],
+    ["p", "Account Name: Dev Genie Software"],
+    ["p", "Branch : Mayur Vihar New Delhi (India)"],
+    ["p", "IFSC Code : VIJB0006048"],
+    ["h", "Payment By PAYPAL"],
+    ["img", "/old/Gallery-paypal.jpg"],
+    [
+      "p",
+      "Dev Genie Software now accepts payments via PayPal, one the cost effective payment gateway for accepting online payments. We accept payments from verified PayPal Accounts only."
+    ]
   ],
-  [
-   "li",
-   "Package for Patholab."
+  "Streaming": [
+    ["img", "/old/Gallery-Streaming.png"],
+    ["h", "Live Streaming"],
+    ["img", "/old/Gallery-live-streaming.png"],
+    [
+      "p",
+      "Media Streaming is delivering audio / video content continuously over the web. With broadband spreading in every corner of the world and latest compression / delivery techniques, Media Streaming is becoming more popular. Dedicated High End / High Bandwidth servers that enable constant delivery of such content are called as Media"
+    ],
+    ["h", "Media Streaming Servers are used in the following ways"],
+    ["li", "On demand audio / video streaming"],
+    ["li", "Live Streaming or Web Casting"],
+    ["h", "Technology"],
+    [
+      "p",
+      "Real Time Messaging Protocol (RTMP) is a protocol used for streaming audio, video and data over the Internet, between a Flash player and a server."
+    ],
+    ["h", "The RTMP protocol has three variations"],
+    ["p", "The \"plain\" protocol which works on top of TCP"],
+    [
+      "p",
+      "RTMPT which is encapsulated within HTTP requests to traverse firewalls"
+    ],
+    [
+      "p",
+      "RTMPS which works just like RTMPT, but over a secure HTTPS connection."
+    ],
+    [
+      "p",
+      "The raw TCP-based RTMP protocol maintains a single persistent connection and allows real-time communication. To guarantee smooth delivery of video and audio streams, while still maintaining the ability to transmit bigger chunks of information, the protocol splits video and data into 128-byte fragments (except for audio which uses 64-byte fragments). Fragments from different streams are then interleaved and multiplexed over a single connection. With longer data chunks, the protocol only carries a one-byte header per fragment, thus incurring very little overhead."
+    ]
   ],
-  [
-   "li",
-   "Package for Indent Management System."
+  "search-engine-optimization": [
+    ["img", "/old/Gallery-e-comm1.png"],
+    ["h", "Search Engine Optimization"],
+    ["li", "Free No Obligation Initial SEO Report"],
+    ["li", "Free One Way Links"],
+    ["li", "Optimization of Title, Meta tags and H1 tags"],
+    ["li", "Other \"On Page\" optimization"],
+    ["li", "W3C Validations for Home page"],
+    ["li", "Optimization of HTML source code"],
+    ["li", "Creation of Themed Link Pages"],
+    ["li", "Creation of links directory for maintaining reciprocal links"],
+    ["li", "Informal fortnightly reports once we start link development"],
+    ["li", "Robot.txt Optimization"],
+    ["li", "Google XML Sitemap"],
+    ["li", "Editing Content for SEO"],
+    ["li", "Creation of New Search Engine Optimized pages"],
+    ["li", "Hand submissions to top search engines and directories"],
+    ["li", "Creation of Froogle Feeds"],
+    ["li", "Manual Link Requests to Related Websites (For 6 months)"],
+    ["li", "Image and Alt Tag Optimization"]
   ],
-  [
-   "li",
-   "Package for Hotel Management System."
+  "Interne-marketing": [
+    ["img", "/old/Gallery-internet-marketing.png"],
+    ["h", "Internet Marketing"],
+    [
+      "p",
+      "Search Engine Optimization and website promotion for any online business begins with proper website optimization. We as a search engine optimization company in India offers SEO services (Search Engine Optimization) that don't use tricks or have secrets we can not share with our clients. We strictly follow search engine guidelines like of Yahoo, MSN and Google web master guidelines for website promotion. We simply analyze the top competitor websites in specific industry and hence does a better website optimization door your web pages that help you to gain increased search rankings."
+    ],
+    [
+      "p",
+      "We are an experienced SEO services company in India delivering the highest quality website promotion strategies, link building and search engine placement for Indian market and foreign market. Our SEO Experts research on your website then performs keyword research, editing content, checking pages densities, checking your back links and finding all latest ways for optimizing your website. We write or edit website content and design of your website attracts more and more customers and traffic"
+    ]
+  ],
+  "Web-promotion": [
+    ["img", "/old/Gallery-web-pro.png"],
+    ["h", "Web Promotion"],
+    [
+      "p",
+      "If you are spending so much on the designing and development of website and the target customers cannot find you then it's simply a waste of resources. A common belief that build your website and consumer will come to you does not hold true with vast internet landscape. A good promotion plan will take your business to consumer rather than waiting for them to come to you. We offer some services which are designed to attra ct meaningful traffic to your website. Promotion is the key to successful presence in the web arena. Without good promotion your customers won't even know that your site exists - to say the least that that they could locate it on the World Wide Web."
+    ],
+    [
+      "p",
+      "A standard promotion pack is included with all of our designing packages. It includes listing your site with leading Internet search engines, such as AltaVista, WebCrawler, Infoseek, Excite, HotBot and Lycos, and with Internet catalogs, such as Yahoo."
+    ],
+    ["p", "We also offer a wide range of custom promotion services including"],
+    [
+      "p",
+      "Registering your site with more than 1800 search engines To keep your listings fresh and current, we can use our Automatic Search-engine Submittal System that refreshes your listings monthly and produces better rankings for important keyword searches. Requesting cross linkages with trade associations and partners. On e of the very effective marketing tools is to locate such partners and request them for strategically placing these linkages on their Web sites. As part of our packages, we create customized banners for your company. We offer static as well as animated advertising banners in different sizes."
+    ],
+    [
+      "p",
+      "Announcing your Web site through selected mailing lists that could be potentially interested in topics covered in your Web site. In order to bring the existence of your new Web site in the knowledge of your customers, vendors and associates, it is important to begin adding your web site address to your printed materials. For example, your web site address (www.yourcompany.com) should be listed on your Business cards, Letterhead, Advertisements etc."
+    ]
+  ],
+  "corporate-presentations": [
+    ["img", "/old/Gallery-web-pro.png"],
+    ["h", "Corporate Presentations"],
+    [
+      "p",
+      "Typically, it is a misconception and disillusionment that a presentation is just a set of slides or web pages, which depict an impulsive thought process, which is usually extempore in nature. It is not at all so. For an enterprising businessman whose Company is worth its salt, a presentation is a personified ambassador of the Company it represents and carries a million messages, proposals & assurances with a lot of depth. A Company's presentation is the Company itself."
+    ],
+    [
+      "p",
+      "An investment in a good Company presentation earns value for money almost instantaneously, brings exposure, upgrades image, focuses strategy, displays strengths and marks a definite edge on competition. It is therefore a sound investment of an intelligent CEO."
+    ],
+    [
+      "p",
+      "Typically, the presentation in today's context is not a cumulative set of slides. Its production involves the software life cycle of Requirement Analysis, Design, Scripting, Development, testing, training and documentation. Like a blueprint of an architect, it has to be designed well as to be successful."
+    ],
+    [
+      "p",
+      "At Creations Infoway, our team intends doing exactly that. Every presentation is made with world standards of software engineering practices, following the entire life cycle of the project, interacting with the client on a continuous basis, seeking approvals at every stage, using state of the art multimedia products and design tools, flexible and scalable to various software media, compatible with web sites and the internet, easily trainable and usable by common users with 'drill down' approach for handling various audiences from CEOs to the basic staff."
+    ]
   ]
- ],
- "desktop-application-development": [
-  [
-   "img",
-   "/old/Gallery-internet-marketing.png"
-  ],
-  [
-   "h",
-   "Desktop Application Development"
-  ],
-  [
-   "p",
-   "Dev Genie Sostware leverages the best-of-technologies to develop rich, user-friendly and effective Desktop Applications that work offline and run off the web browser. We help you spruce-up your business environment through rich, easy-to-use, easy-to-access, new-generation Desktop Applications Development. Our desktop applications facilitate instant content synchronization, quick file system access and ready management of downloadable content even while working offline."
-  ],
-  [
-   "p",
-   "Applying our industry expertise and technical experience, we develop Desktop Applications that tone-down the complexity of your business processes, improve your performance and accelerate your business productivity. By making complicated and tedious operations simpler, our Desktop Applications help you synchronize important processes and streamline your IT operations in a proper, growth-enhancing manner. Keeping up with the School Management, Cons-Tech our desktop applications are on par with Applications and allow you to enjoy the multifarious features and facilities offered by Dev Genie Software."
-  ],
-  [
-   "h",
-   "Service Highlights"
-  ],
-  [
-   "p",
-   "We engage in Designing and Building Desktop Applications that involve Visual Basic development, C# development, VB.NET development, ASP.NET development, Adobe AIR, JAVA Development - Swing and other technologies. Strategically-effective, risk-repellant and easy-to-maintain, our applications facilitate enhancements that are modular to upgrades and changes and hold proof against data thefts or technical mishaps. Our Desktop Applications development spans several platforms and languages."
-  ]
- ],
- "software-maintenance-support": [
-  [
-   "img",
-   "/old/Gallery-internet-marketing.png"
-  ],
-  [
-   "h",
-   "Software Maintenance & Support"
-  ],
-  [
-   "p",
-   "Now, you can get the optimum level of support and flexible, single-source contract options with Software Support Services - software maintenance for operating systems. Available through our Service Elect offerings for clients who purchase a new System or who want to upgrade their existing operating system levels, this service offers a one-year minimum of software maintenance.*"
-  ],
-  [
-   "h",
-   "Highlights"
-  ],
-  [
-   "li",
-   "Access to Dev Genie remote technical software support"
-  ],
-  [
-   "li",
-   "Access to updates, new versions and releases of applicable software"
-  ],
-  [
-   "li",
-   "24x7 support option"
-  ],
-  [
-   "li",
-   "Processor-based pricing on a per-machine basis"
-  ],
-  [
-   "li",
-   "ERP for Production & Operation of Building & Construction Companies."
-  ],
-  [
-   "li",
-   "Package for School Management System."
-  ],
-  [
-   "li",
-   "Package for Account Management System."
-  ],
-  [
-   "li",
-   "Package for Filling Station."
-  ],
-  [
-   "li",
-   "Package for Sales and Marketing Management System."
-  ],
-  [
-   "li",
-   "Package for Inventory Management System."
-  ],
-  [
-   "li",
-   "Package for HR Management System."
-  ],
-  [
-   "li",
-   "Package for Patholab."
-  ],
-  [
-   "li",
-   "Package for Indent Management System."
-  ],
-  [
-   "li",
-   "Package for Hotel Management System."
-  ],
-  [
-   "p",
-   "We are known for the customization of our Software for our Customers according to their requirements and specifications."
-  ]
- ],
- "mobile-solutions": [
-  [
-   "img",
-   "/old/Gallery-Mobility-solutions.png"
-  ],
-  [
-   "h",
-   "Mobility Solutions"
-  ],
-  [
-   "img",
-   "/old/Gallery-mobile-solutions.png"
-  ],
-  [
-   "p",
-   "We are Authorized B2B Sales Channel Partner of Samsung Enterprise Mobility Solutions. we offer Wide range of Samsung IT, Mobilty product and services to our corporate customers."
-  ],
-  [
-   "h",
-   "Common Solutions"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Security-0-0-0-0.jpg"
-  ],
-  [
-   "li",
-   "Security"
-  ],
-  [
-   "li",
-   "Consistently reliable mobile security that includes authorization, authentication, VPN, encryption,MDM & more."
-  ],
-  [
-   "img",
-   "/old/Gallery-Messaging-0-0.jpg"
-  ],
-  [
-   "li",
-   "Messaging Full-feature business messaging solutions to efficiently and securely administer corporate messaging systems."
-  ],
-  [
-   "img",
-   "/old/Gallery-Unified_Communication_Collaboration-0-0.jpg"
-  ],
-  [
-   "li",
-   "Unified Communication & Collaboration The UC&C package integrates real & non-real time mobile business solutions so that you are always connected."
-  ],
-  [
-   "img",
-   "/old/Gallery-Virtualization-0-0.jpg"
-  ],
-  [
-   "li",
-   "Virtualization Virtualization solutions with consistent and secure access across multiple devices & networks."
-  ],
-  [
-   "img",
-   "/old/Gallery-Business_Intelligence-0-0.jpg"
-  ],
-  [
-   "li",
-   "Business Intelligence Access business intelligence tools anytime, anywhere, and on any device; to make informed decisions."
-  ],
-  [
-   "h",
-   "Industry Solutions"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Education-0-1-0.jpg"
-  ],
-  [
-   "li",
-   "Education Twenty-first century education tools"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Automotive-0-1-0.jpg"
-  ],
-  [
-   "li",
-   "Automotive Revolutionising the automotive sector"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Healthcare-0-1-0.jpg"
-  ],
-  [
-   "li",
-   "Healthcare Patient support made easier"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Retail-Hospitality-0-1-0.jpg"
-  ],
-  [
-   "li",
-   "Retail & Hospitality Better customer service experience"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Transportation-Logistics-0-1-0.jpg"
-  ],
-  [
-   "li",
-   "Transportation & Logistics Streamlined industry solution"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile-Solutions-Others-0-1-0.jpg"
-  ],
-  [
-   "li",
-   "Others Create and distribute brochures with no hassle World"
-  ],
-  [
-   "h",
-   "Need more Information?"
-  ],
-  [
-   "img",
-   "/old/Gallery-ico_contact.gif"
-  ],
-  [
-   "p",
-   "Request information about Samsung business products, solutions and services."
-  ],
-  [
-   "p",
-   "We will contact you shortly."
-  ],
-  [
-   "p",
-   "Emai ID : amit@devgeniesoftare.com, amit@devgeniesoftware.in"
-  ],
-  [
-   "p",
-   "Mobile NI : +91-9717778537"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile_Solution_Partnership_Program_213-1-0.jpg"
-  ],
-  [
-   "h",
-   "Samsung Enterprise Alliance Program"
-  ],
-  [
-   "p",
-   "Samsung is your reliable business partner to realize your potential"
-  ],
-  [
-   "p",
-   "Learn More"
-  ],
-  [
-   "img",
-   "/old/Gallery-Mobile_Solution_Developers_Program_213-1-0.jpg"
-  ],
-  [
-   "h",
-   "Opportunity with Samsung"
-  ],
-  [
-   "p",
-   "Samsung Developers is the integrated service for every developer working on content with Samsung"
-  ],
-  [
-   "p",
-   "Learn More"
-  ]
- ],
- "IOS-apps-development": [
-  [
-   "h",
-   "IOS Apps Development"
-  ],
-  [
-   "p",
-   "/ Pages / IOS Apps Development"
-  ],
-  [
-   "h",
-   "Mobile IOS Applications"
-  ],
-  [
-   "p",
-   "Businesses are transforming and making entry into the world of mobile phones rather than using computers and you can stay ahead with the help of the best mobile apps developed for your business. It is very vital that your websites are mobile friendly and load easily on mobile for the users, but it will be more impressive if you provide personalized application of your business to have access on their Smartphones or tablets. IPhone is the most used device worldwide and having an iPhone app developed is a brilliant opportunity to earn great profits. Mobile IOS apps that crash or look untrustworthy in their design or layout negatively impact your business and severely affect companyâ€™s reputation. Customers nowadays take mobile IOS apps very seriously and almost only these applications are used instead of websites or modules. The apple devices have been number one in the market since a long time now."
-  ],
-  [
-   "p",
-   "We create meaningful brands through individuality, print and digital experiences for small entrepreneurs all over the world. Matrix Web Studio was begin on the idea of getting back to basicsâ€”working with a handful of artistic people and keeping things sincere, focused and thoughtful. We're enthused by the passion in our clients and we truly concern about seeing them succeed."
-  ],
-  [
-   "p",
-   "Our responsibility is not restricted to creating high-quality websites for you, but we walk an extra mile to support with you in fabricating a brand approach, upgrading your online image and assist you reach out to the international market. We also expand our helping hand for our clients who aim to promote their business online through search engine marketing. We trust in providing a complete uninterrupted solution, whether you go live or print, our fully modified solution are guaranteed to fit in your requirement as well as in your financial plan."
-  ],
-  [
-   "p",
-   "Among many competitors in the field of Web Design and Development services, Matrix strives hard to surpass well in its mission. Most of our clients have been with us. We are very bigheaded of being a customer's-oriented design company, and we look after all our business relations with great care and concentration."
-  ],
-  [
-   "h",
-   "Our History"
-  ],
-  [
-   "p",
-   "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse et justo. Praesent mattis commodo augue. Aliquam ornare hendrerit augue"
-  ],
-  [
-   "h",
-   "world's largest"
-  ],
-  [
-   "p",
-   "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
-  ],
-  [
-   "h",
-   "45 million domains"
-  ],
-  [
-   "p",
-   "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
-  ],
-  [
-   "h",
-   "10 million customers"
-  ],
-  [
-   "p",
-   "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
-  ],
-  [
-   "h",
-   "24/7 Support"
-  ],
-  [
-   "p",
-   "Lorem Ipsum is simply dummy text of theprinting and typesetting it has the randomised wordswhich ."
-  ],
-  [
-   "h",
-   "Meet Our Team"
-  ],
-  [
-   "p",
-   "You know an amazing web design when you see itâ€¦ but what really makes it work? This session is dedicated to a series of essays, articles and tutorials on the topic of understanding the theory behind great website designs."
-  ],
-  [
-   "h",
-   "Celina John"
-  ],
-  [
-   "p",
-   "Manager"
-  ],
-  [
-   "h",
-   "Michael Nicholas"
-  ],
-  [
-   "p",
-   "Developer"
-  ],
-  [
-   "h",
-   "Jessica Christopher"
-  ],
-  [
-   "p",
-   "Support"
-  ],
-  [
-   "h",
-   "Alexander"
-  ],
-  [
-   "p",
-   "Marketing"
-  ]
- ],
- "Turnkey-projects": [
-  [
-   "img",
-   "/old/Gallery-Turnkey-Projects.png"
-  ],
-  [
-   "h",
-   "Turnkey Projects"
-  ],
-  [
-   "img",
-   "/old/Gallery-Turnkey-header.png"
-  ],
-  [
-   "p",
-   "Dev Genie Software offers turnkey solution for Lead acid battery recycling processes & plant. We are one of the Leading Turnkey Projects Supplier for Lead Smelting & Recycling. Through our turnkey projects we work closely with our customers to fulfill their specific needs for customized packaged solution for them. We are committed to providing tailor-made solutions for processing and recycling of Lead Battery Scrap & Lead Oxide Plant with a special focus on delivering value and effective pollution control. Our solutions meet the complete needs of small to medium scale Lead Processing Units with a range of products and services. Our Plants are targeted at maintaining high levels of Environmental Integrity and Cost competitiveness. Our operations guidelines. Our turnkey services address both technical & regulatory requirements."
-  ],
-  [
-   "p",
-   "We are a global Leader in Smelting solution provider & provide Technology and Solutions for Lead Smelting, Lead Refining, Lead Alloying and Lead Oxides Manufacturing & Processing. We do everything from start to finish to ensure the customer's project is a success. As a supplier of both equipment & services we are well positioned to know what a customer's need are & what is needed to supply it. Nothing is left out & nothing gets added they don't need."
-  ]
- ],
- "website-design-development": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
-  ],
-  [
-   "h",
-   "Website Design & Development"
-  ],
-  [
-   "p",
-   "The first step in developing a Web site is determining the best way to display company information and the most effective way of navigation. This includes the creation of a site map (story-board) showing all the pages and links that will make up the Web site."
-  ],
-  [
-   "p",
-   "Our design team will create a Web site that is attractive and visitor-friendly with quality graphics that load quickly. It will be easy to navigate with meaningful, well-organized content. Your new site will make visitors want to stay and will prompt them to take the action you want them to take (such as purchasing your products or valuing your image)."
-  ],
-  [
-   "h",
-   "Graphic Design and Scanning"
-  ],
-  [
-   "p",
-   "The World Wide Web is a colorful graphic medium with limitless artistic possibilities. We provide professional graphic design services for every Web site. Our graphic designers incorporate your company logo, trademark, or symbol, and reflect your company image."
-  ],
-  [
-   "p",
-   "We also create custom graphics including animated images that will give each site a unique theme. Artwork such as existing images, logos and pictures are scanned from any existing materials such as brochures, photographs, or catalogs, and then converted into a Web-browser compatible format for display in the HTML files. If required, these are digitally enhanced to improve its appearance. All graphics are compressed for faster download time."
-  ],
-  [
-   "p",
-   "Interaction with your visitors is what separates brochure web sites from the sites that are integrated with your business processes. To add interactivity to your Web pages, we use JavaScript and CGI programming, Auto Responders and E-mail Lists, which perform a variety of functions ranging from simple pop-up windows to response forms to virtual store-fronts with ordering forms."
-  ],
-  [
-   "p",
-   "You have time-critical messages for your customers: sales, meetings, presentations, and you need a dynamic way to get them posted.Our primary target market is small to medium-sized businesses, and our mission is to help you develop, design, promote, and maintain your web site. From custom graphic design and business logos, to secure eCommerce, brochure sites, online multimedia features, Flash animated web sites, search engine registration and positioning, and much more."
-  ],
-  [
-   "p",
-   "Not sure how to take your business onto the internet? Need help figuring out how to take your existing web site to the next level? DGST can help you plan your internet strategy and prepare you for an internet activated business."
-  ],
-  [
-   "p",
-   "DGST with it's team of dedicated, experienced and creative professionals in the field of designing, multimedia and programming are capable of delivering the best."
-  ],
-  [
-   "p",
-   "Our website designing and development charges are as under"
-  ],
-  [
-   "li",
-   "Home Page : Rs. 3500 / US $70 (Semi Dynamic)"
-  ],
-  [
-   "li",
-   "Subsequent Page : Rs.1000/ US $20 (Semi Dynamic)"
-  ],
-  [
-   "li",
-   "Or Any Package you choose."
-  ],
-  [
-   "li",
-   "Page refers to an A4 size page."
-  ],
-  [
-   "li",
-   "All texts and graphics has to provided by the clients."
-  ],
-  [
-   "li",
-   "To contact us about any of the above services please e-mail info@dgstonline.com, or complete one of our online Enquiry forms."
-  ]
- ],
- "custom-website-design": [
-  [
-   "img",
-   "/old/Gallery-e-comm1.png"
-  ],
-  [
-   "h",
-   "Custom Website Design"
-  ],
-  [
-   "li",
-   "Custom blog Designing"
-  ],
-  [
-   "li",
-   "WordPress Installation , Configuration, Implementation and Manual Documentation."
-  ],
-  [
-   "li",
-   "Customizing Wordpress Themes and Templates Development"
-  ],
-  [
-   "li",
-   "Wordpress Data Migration from other Platforms"
-  ],
-  [
-   "li",
-   "Migration from other blogging systems to WordPress"
-  ],
-  [
-   "li",
-   "Wordpress Blog using WordPress Framework"
-  ],
-  [
-   "li",
-   "Wordpress CMS sites using WordPress Framework"
-  ],
-  [
-   "li",
-   "Wordpress Plug-in / Modules / Components implementation, Modification and Development"
-  ],
-  [
-   "li",
-   "WordPress Multi user and Corporate Blogging"
-  ],
-  [
-   "li",
-   "Wordpress: Social Networking Integration"
-  ],
-  [
-   "li",
-   "Wordpress: E-Commerce Development & Integration"
-  ],
-  [
-   "li",
-   "WordPress server and domain migration"
-  ],
-  [
-   "li",
-   "WordPress upgrades"
-  ],
-  [
-   "li",
-   "WordPress MU installation"
-  ],
-  [
-   "li",
-   "Install the latest version of WordPress to use as a Blog or CMS"
-  ],
-  [
-   "li",
-   "Creation of a database for use by WordPress"
-  ],
-  [
-   "li",
-   "Install advanced Ping list"
-  ],
-  [
-   "li",
-   "WordPress SEO services"
-  ],
-  [
-   "li",
-   "Set up your permalinks to improve SEO of your site"
-  ],
-  [
-   "li",
-   "Install a robots.txt file to guide search engine spiders indexing your site"
-  ],
-  [
-   "h",
-   "Drupal Development"
-  ],
-  [
-   "p",
-   "Drupal is an open source web content management system used by numerous organizations ranging from Enterprises and Goverments to Media Companies, Non-Profits and SMB's. We provide full development services that include: Planning and Discovery, Wireframe creation, creative design, development, site theming and support services. We have built a numerous large scale Drupal sites and have expertise in ensuring that a Drupal site can handle large volumes of traffic."
-  ],
-  [
-   "h",
-   "Custom Joomla Development"
-  ],
-  [
-   "p",
-   "Our custom development involves (but is not limited to) integrating popular Joomla extensions like omsocial, K2, ommunity Builder, or any third party extensions. We can also integrate any bespoke unctionalities, if you need"
-  ],
-  [
-   "h",
-   "Joomla Maintenance Services"
-  ],
-  [
-   "p",
-   "Our portfolio of Maintenance services includes but is not restricted to, setting up and maintaining Joomla.We can also help you to upgrade to an enhanced version. Our service portfolio also includes carrying regular audits, bug fixing and trouble shooting, to ensure performance optimization."
-  ],
-  [
-   "h",
-   "PSD To Joomla Template"
-  ],
-  [
-   "p",
-   "We can convert any of your design layout to a Joomla Template of your choice. We deliver pixel perfect templates and all our conversions are W3C compliant and tested for cross browser compatibility. What is more, we accept all design formats ( PNG, PSD, AI, JPG)."
-  ]
- ],
- "content-managment": [
-  [
-   "img",
-   "/old/Gallery-e-comm1.png"
-  ],
-  [
-   "h",
-   "Content Management"
-  ],
-  [
-   "li",
-   "Custom blog Designing"
-  ],
-  [
-   "li",
-   "Wordpress: E-Commerce Development & Integration"
-  ]
- ],
- "e-commerce-solutions": [
-  [
-   "img",
-   "/old/Gallery-e-comm1.png"
-  ],
-  [
-   "h",
-   "Ecommerce Solutions"
-  ],
-  [
-   "p",
-   "Computer-based information technologies, especially emphasis upon process, system and code has enabled business models and processes to perceive that they too function as forms or subsets of Information Technology (IT). Today, everyone is looking towards owning a computer and internet to aid their business processes. One such example is e-commerce."
-  ],
-  [
-   "p",
-   "E-commerce is a business solution where buying and selling of product or a service is conducted over electronic systems and Internet. Prime focus of any e-commerce website is \"Online sales\", sale of products and services. The biggest advantages being comfort, choice, reach ability and competitive pricing. E-commerce website development and ecommerce services in India has made business so simple that, today I can start a business from my home and I can reach a client in any part of the world and provide my service with ease. All that we need is an e-commerce site."
-  ],
-  [
-   "p",
-   "Doft me based out of India has been in the fore front, in continuously improving the way e-commerce sites and e-commerce solutions are developed and deployed. We can proudly boast that if e-commerce today in India has gained so much of value and momentum, definitely there is a formidable contribution of Doft me. Doft me continuously keep on exploring latest trends in global online shopping, ecommerce web designs, ecommerce services, assimilate these concepts and put them into practice whenever and wherever it is possible. Urbanization and globalization in Indian metros like New Delhi, Chennai, Mumbai, Pune, Kolkata, Bangalore and about to be metros like Ahmedabad, Cochin, has lead many a business houses to take up the path of e-commerce. Be it fresh fruits, vegetables, groceries, music, or for that matter any lifestyle product. The acceptance for this model has been instant and people welcomed the practice with a red carpet, the reason is quite satisfactory too, it is saving their time, economy(both for customer and supplier) and on road traffic too."
-  ]
- ],
- "payment-gateway": [
-  [
-   "img",
-   "/old/Gallery-e-comm1.png"
-  ],
-  [
-   "h",
-   "Payment option"
-  ],
-  [
-   "h",
-   "Payment By Bank Account Transfer"
-  ],
-  [
-   "p",
-   "For customers in India Dev Genie Software prefers payment to our SBI / VIJAYA Bank account."
-  ],
-  [
-   "p",
-   "Now you will be able to pay your Account Fee from any of the SBI / VIJAYA Bank branch near to you to our Account [You need not have an account in SBI / VIJAYA Bank]. Please pay as Cash / Cheque or DD to SBI VIJAYA Bank Account."
-  ],
-  [
-   "p",
-   "Note: Once payment is remitted, please make sure you send mail to info@dgstonline.com or create a ticket in the memberâ€™s area or SMS/call."
-  ],
-  [
-   "img",
-   "/old/Gallery-sbi-bank.png"
-  ],
-  [
-   "p",
-   "A/C No: ....................................../"
-  ],
-  [
-   "p",
-   "Account Name: Dev Genie Software"
-  ],
-  [
-   "p",
-   "Branch : Mayur Vihar New Delhi (India)"
-  ],
-  [
-   "p",
-   "IFSC Code : SBI.............................../"
-  ],
-  [
-   "img",
-   "/old/Gallery-vijay-bank-logo.jpg"
-  ],
-  [
-   "p",
-   "A/C No: 604800301000187"
-  ],
-  [
-   "p",
-   "Account Name: Dev Genie Software"
-  ],
-  [
-   "p",
-   "Branch : Mayur Vihar New Delhi (India)"
-  ],
-  [
-   "p",
-   "IFSC Code : VIJB0006048"
-  ],
-  [
-   "h",
-   "Payment By PAYPAL"
-  ],
-  [
-   "img",
-   "/old/Gallery-paypal.jpg"
-  ],
-  [
-   "p",
-   "Dev Genie Software now accepts payments via PayPal, one the cost effective payment gateway for accepting online payments. We accept payments from verified PayPal Accounts only."
-  ]
- ],
- "Streaming": [
-  [
-   "img",
-   "/old/Gallery-Streaming.png"
-  ],
-  [
-   "h",
-   "Live Streaming"
-  ],
-  [
-   "img",
-   "/old/Gallery-live-streaming.png"
-  ],
-  [
-   "p",
-   "Media Streaming is delivering audio / video content continuously over the web. With broadband spreading in every corner of the world and latest compression / delivery techniques, Media Streaming is becoming more popular. Dedicated High End / High Bandwidth servers that enable constant delivery of such content are called as Media"
-  ],
-  [
-   "h",
-   "Media Streaming Servers are used in the following ways"
-  ],
-  [
-   "li",
-   "On demand audio / video streaming"
-  ],
-  [
-   "li",
-   "Live Streaming or Web Casting"
-  ],
-  [
-   "h",
-   "Technology"
-  ],
-  [
-   "p",
-   "Real Time Messaging Protocol (RTMP) is a protocol used for streaming audio, video and data over the Internet, between a Flash player and a server."
-  ],
-  [
-   "h",
-   "The RTMP protocol has three variations"
-  ],
-  [
-   "p",
-   "The \"plain\" protocol which works on top of TCP"
-  ],
-  [
-   "p",
-   "RTMPT which is encapsulated within HTTP requests to traverse firewalls"
-  ],
-  [
-   "p",
-   "RTMPS which works just like RTMPT, but over a secure HTTPS connection."
-  ],
-  [
-   "p",
-   "The raw TCP-based RTMP protocol maintains a single persistent connection and allows real-time communication. To guarantee smooth delivery of video and audio streams, while still maintaining the ability to transmit bigger chunks of information, the protocol splits video and data into 128-byte fragments (except for audio which uses 64-byte fragments). Fragments from different streams are then interleaved and multiplexed over a single connection. With longer data chunks, the protocol only carries a one-byte header per fragment, thus incurring very little overhead."
-  ]
- ],
- "search-engine-optimization": [
-  [
-   "img",
-   "/old/Gallery-e-comm1.png"
-  ],
-  [
-   "h",
-   "Search Engine Optimization"
-  ],
-  [
-   "li",
-   "Free No Obligation Initial SEO Report"
-  ],
-  [
-   "li",
-   "Free One Way Links"
-  ],
-  [
-   "li",
-   "Optimization of Title, Meta tags and H1 tags"
-  ],
-  [
-   "li",
-   "Other \"On Page\" optimization"
-  ],
-  [
-   "li",
-   "W3C Validations for Home page"
-  ],
-  [
-   "li",
-   "Optimization of HTML source code"
-  ],
-  [
-   "li",
-   "Creation of Themed Link Pages"
-  ],
-  [
-   "li",
-   "Creation of links directory for maintaining reciprocal links"
-  ],
-  [
-   "li",
-   "Informal fortnightly reports once we start link development"
-  ],
-  [
-   "li",
-   "Robot.txt Optimization"
-  ],
-  [
-   "li",
-   "Google XML Sitemap"
-  ],
-  [
-   "li",
-   "Editing Content for SEO"
-  ],
-  [
-   "li",
-   "Creation of New Search Engine Optimized pages"
-  ],
-  [
-   "li",
-   "Hand submissions to top search engines and directories"
-  ],
-  [
-   "li",
-   "Creation of Froogle Feeds"
-  ],
-  [
-   "li",
-   "Manual Link Requests to Related Websites (For 6 months)"
-  ],
-  [
-   "li",
-   "Image and Alt Tag Optimization"
-  ]
- ],
- "Interne-marketing": [
-  [
-   "img",
-   "/old/Gallery-internet-marketing.png"
-  ],
-  [
-   "h",
-   "Internet Marketing"
-  ],
-  [
-   "p",
-   "Search Engine Optimization and website promotion for any online business begins with proper website optimization. We as a search engine optimization company in India offers SEO services (Search Engine Optimization) that don't use tricks or have secrets we can not share with our clients. We strictly follow search engine guidelines like of Yahoo, MSN and Google web master guidelines for website promotion. We simply analyze the top competitor websites in specific industry and hence does a better website optimization door your web pages that help you to gain increased search rankings."
-  ],
-  [
-   "p",
-   "We are an experienced SEO services company in India delivering the highest quality website promotion strategies, link building and search engine placement for Indian market and foreign market. Our SEO Experts research on your website then performs keyword research, editing content, checking pages densities, checking your back links and finding all latest ways for optimizing your website. We write or edit website content and design of your website attracts more and more customers and traffic"
-  ]
- ],
- "Web-promotion": [
-  [
-   "img",
-   "/old/Gallery-web-pro.png"
-  ],
-  [
-   "h",
-   "Web Promotion"
-  ],
-  [
-   "p",
-   "If you are spending so much on the designing and development of website and the target customers cannot find you then it's simply a waste of resources. A common belief that build your website and consumer will come to you does not hold true with vast internet landscape. A good promotion plan will take your business to consumer rather than waiting for them to come to you. We offer some services which are designed to attra ct meaningful traffic to your website. Promotion is the key to successful presence in the web arena. Without good promotion your customers won't even know that your site exists - to say the least that that they could locate it on the World Wide Web."
-  ],
-  [
-   "p",
-   "A standard promotion pack is included with all of our designing packages. It includes listing your site with leading Internet search engines, such as AltaVista, WebCrawler, Infoseek, Excite, HotBot and Lycos, and with Internet catalogs, such as Yahoo."
-  ],
-  [
-   "p",
-   "We also offer a wide range of custom promotion services including"
-  ],
-  [
-   "p",
-   "Registering your site with more than 1800 search engines To keep your listings fresh and current, we can use our Automatic Search-engine Submittal System that refreshes your listings monthly and produces better rankings for important keyword searches. Requesting cross linkages with trade associations and partners. On e of the very effective marketing tools is to locate such partners and request them for strategically placing these linkages on their Web sites. As part of our packages, we create customized banners for your company. We offer static as well as animated advertising banners in different sizes."
-  ],
-  [
-   "p",
-   "Announcing your Web site through selected mailing lists that could be potentially interested in topics covered in your Web site. In order to bring the existence of your new Web site in the knowledge of your customers, vendors and associates, it is important to begin adding your web site address to your printed materials. For example, your web site address (www.yourcompany.com) should be listed on your Business cards, Letterhead, Advertisements etc."
-  ]
- ],
- "corporate-presentations": [
-  [
-   "img",
-   "/old/Gallery-web-pro.png"
-  ],
-  [
-   "h",
-   "Corporate Presentations"
-  ],
-  [
-   "p",
-   "Typically, it is a misconception and disillusionment that a presentation is just a set of slides or web pages, which depict an impulsive thought process, which is usually extempore in nature. It is not at all so. For an enterprising businessman whose Company is worth its salt, a presentation is a personified ambassador of the Company it represents and carries a million messages, proposals & assurances with a lot of depth. A Company's presentation is the Company itself."
-  ],
-  [
-   "p",
-   "An investment in a good Company presentation earns value for money almost instantaneously, brings exposure, upgrades image, focuses strategy, displays strengths and marks a definite edge on competition. It is therefore a sound investment of an intelligent CEO."
-  ],
-  [
-   "p",
-   "Typically, the presentation in today's context is not a cumulative set of slides. Its production involves the software life cycle of Requirement Analysis, Design, Scripting, Development, testing, training and documentation. Like a blueprint of an architect, it has to be designed well as to be successful."
-  ],
-  [
-   "p",
-   "At Creations Infoway, our team intends doing exactly that. Every presentation is made with world standards of software engineering practices, following the entire life cycle of the project, interacting with the client on a continuous basis, seeking approvals at every stage, using state of the art multimedia products and design tools, flexible and scalable to various software media, compatible with web sites and the internet, easily trainable and usable by common users with 'drill down' approach for handling various audiences from CEOs to the basic staff."
-  ]
- ]
 }

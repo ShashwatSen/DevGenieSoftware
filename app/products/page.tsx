@@ -25,7 +25,7 @@ export default function Products() {
       {products.map((p) => (
         <article key={p.name} className="glass mt-10 grid overflow-hidden rounded-3xl lg:grid-cols-2">
           <a href={p.site} target="_blank" aria-label={`Open the ${p.name} website`}>
-            <Image src={p.shot} width={1100} height={700} sizes="(min-width: 1024px) 560px, 100vw" alt={`${p.name} website`} className="h-full w-full object-cover object-top" />
+            <Image src={p.shot} loading={p.name === "AIMS PLUS" ? "eager" : "lazy"} fetchPriority={p.name === "AIMS PLUS" ? "high" : "auto"} width={1100} height={700} sizes="(min-width: 1024px) 560px, 100vw" alt={`${p.name} website`} className="h-full w-full object-cover object-top" />
           </a>
           <div className="p-8">
             <h2 className="text-2xl font-semibold">{p.name}</h2>

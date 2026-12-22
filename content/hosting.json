@@ -1,498 +1,261 @@
 {
- "web-hosting": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
-  ],
-  [
-   "h",
-   "Web Hosting"
-  ],
-  [
-   "p",
-   "DGST a premier web hosting company in New Delhi - India - provides web hosting on linux and web hosting on windows servers, domain name registration services, website designing, ecommerce solutions with fast and reliable connectivity and excellent customer support."
-  ],
-  [
-   "p",
-   "Each Web site comes with at least one POP email account (info@yourcompany.com) - which is very important to establish communication between your company and the public. Your sites are hosted on web servers ensuring maximum uptime, maximum security, and fastest response time for your visitors."
-  ],
-  [
-   "h",
-   "Windows Hosting"
-  ],
-  [
-   "p",
-   "Windows hosting provides specific options not available on our Linux hosting platform such as ASP.NET, ASP, SQL 7.0, MS Access. Active Server Pages, commonly referred to as ASP, can provide many of the same features that CGI or PHP does on Linux servers. Our windows hosting starts for as low as Rs.1500/US$32 per year."
-  ],
-  [
-   "p",
-   "W2K accounts provide the ability to do some advanced development; however, they also make it extremely easy for the novice to get started. It's as simple as logging into your account and uploading files immediately!"
-  ],
-  [
-   "p",
-   "Some of the key features of windows web hosting are : asp.net, asp, msaccess database, mssql server 7.0, java servlets, jsp, php, cgi-bin, perl, cdonts, cdo, front page 2002 server extensions, free webalizer, free webmail, control panel to manage your email, unlimited ftp access, unlimited pop3 email accounts, unlimited data transfer, 99.9% server uptime and more..."
-  ],
-  [
-   "h",
-   "Linux Hosting"
-  ],
-  [
-   "p",
-   "RedHat Linux is the traditional web hosting platform that powers web sites on an extremely reliable and robust platform. Our most affordable and reliable hosting packages are Linux based, with prices starting at only Rs.900/US$19 per year."
-  ],
-  [
-   "p",
-   "All Linux accounts contain access to the best live automated control panel offered anywhere. Linux has gained a reputation for being a rock-solid, extremely stable, operating system."
-  ],
-  [
-   "p",
-   "Some of the key features of linux web hosting are : PHP, CGI-BIN, PERL, free mysql database, phpmyadmin, java servlets, JSP, front page 2002 server extensions, free webmail, control panel to manage your email, unlimited pop3 email accounts, unlimited ftp access, unlimited data transfer, 99.9% server uptime and more..."
-  ],
-  [
-   "h",
-   "Database hosting on the Web"
-  ],
-  [
-   "p",
-   "We also host databases on the Web. When a user visits your Web site and submits search criteria, the query runs based on the values of SQL parameter fields. The results are then combined with an Active Server Page, which acts as a custom form handler, and returned to the Web browser for display. The database may be inventory database, membership database or clientage database."
-  ],
-  [
-   "p",
-   "You could get following domain name setup options"
-  ],
-  [
-   "li",
-   "www.yourcompany.com"
-  ],
-  [
-   "li",
-   "www.dgstonline.com/yourcompany"
-  ],
-  [
-   "p",
-   "In the first option, which is Virtual Domain Hosting, your preferred domain is made registered depending on its availability. The second option is offered for companies or individuals who do not need a large Web site that requires lots of space on the server or for those who do not need to keep the pages online for a long period of time."
-  ]
- ],
- "Linux-Plans": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
-  ],
-  [
-   "h",
-   "Linux Plans"
-  ],
-  [
-   "img",
-   "/old/Gallery-linux-banner.png"
-  ],
-  [
-   "table",
-   [
+  "web-hosting": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Web Hosting"],
     [
-     "INR",
-     "Server Space",
-     "Bandwidth Per Month",
-     "Domains",
-     "Support"
+      "p",
+      "DGST a premier web hosting company in New Delhi - India - provides web hosting on linux and web hosting on windows servers, domain name registration services, website designing, ecommerce solutions with fast and reliable connectivity and excellent customer support."
     ],
     [
-     "1860",
-     "20MB",
-     "1000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
+      "p",
+      "Each Web site comes with at least one POP email account (info@yourcompany.com) - which is very important to establish communication between your company and the public. Your sites are hosted on web servers ensuring maximum uptime, maximum security, and fastest response time for your visitors."
+    ],
+    ["h", "Windows Hosting"],
+    [
+      "p",
+      "Windows hosting provides specific options not available on our Linux hosting platform such as ASP.NET, ASP, SQL 7.0, MS Access. Active Server Pages, commonly referred to as ASP, can provide many of the same features that CGI or PHP does on Linux servers. Our windows hosting starts for as low as Rs.1500/US$32 per year."
     ],
     [
-     "3500",
-     "100MB",
-     "2000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
+      "p",
+      "W2K accounts provide the ability to do some advanced development; however, they also make it extremely easy for the novice to get started. It's as simple as logging into your account and uploading files immediately!"
     ],
     [
-     "9000",
-     "500MB",
-     "3000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
+      "p",
+      "Some of the key features of windows web hosting are : asp.net, asp, msaccess database, mssql server 7.0, java servlets, jsp, php, cgi-bin, perl, cdonts, cdo, front page 2002 server extensions, free webalizer, free webmail, control panel to manage your email, unlimited ftp access, unlimited pop3 email accounts, unlimited data transfer, 99.9% server uptime and more..."
+    ],
+    ["h", "Linux Hosting"],
+    [
+      "p",
+      "RedHat Linux is the traditional web hosting platform that powers web sites on an extremely reliable and robust platform. Our most affordable and reliable hosting packages are Linux based, with prices starting at only Rs.900/US$19 per year."
     ],
     [
-     "15000",
-     "1GB",
-     "4000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
+      "p",
+      "All Linux accounts contain access to the best live automated control panel offered anywhere. Linux has gained a reputation for being a rock-solid, extremely stable, operating system."
     ],
     [
-     "20000",
-     "4GB",
-     "10000 GB",
-     "2 Domain",
-     "PHP MYSQL Database"
+      "p",
+      "Some of the key features of linux web hosting are : PHP, CGI-BIN, PERL, free mysql database, phpmyadmin, java servlets, JSP, front page 2002 server extensions, free webmail, control panel to manage your email, unlimited pop3 email accounts, unlimited ftp access, unlimited data transfer, 99.9% server uptime and more..."
     ],
+    ["h", "Database hosting on the Web"],
     [
-     "45000",
-     "10GB",
-     "20000 GB",
-     "5 Domain",
-     "PHP MYSQL Database"
+      "p",
+      "We also host databases on the Web. When a user visits your Web site and submits search criteria, the query runs based on the values of SQL parameter fields. The results are then combined with an Active Server Page, which acts as a custom form handler, and returned to the Web browser for display. The database may be inventory database, membership database or clientage database."
+    ],
+    ["p", "You could get following domain name setup options"],
+    ["li", "www.yourcompany.com"],
+    ["li", "www.dgstonline.com/yourcompany"],
+    [
+      "p",
+      "In the first option, which is Virtual Domain Hosting, your preferred domain is made registered depending on its availability. The second option is offered for companies or individuals who do not need a large Web site that requires lots of space on the server or for those who do not need to keep the pages online for a long period of time."
     ]
-   ]
   ],
-  [
-   "h",
-   "Send Your Enquiry"
-  ]
- ],
- "windows-plans": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
+  "Linux-Plans": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Linux Plans"],
+    ["img", "/old/Gallery-linux-banner.png"],
+    [
+      "table",
+      [
+        ["INR", "Server Space", "Bandwidth Per Month", "Domains", "Support"],
+        ["1860", "20MB", "1000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["3500", "100MB", "2000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["9000", "500MB", "3000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["15000", "1GB", "4000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["20000", "4GB", "10000 GB", "2 Domain", "PHP MYSQL Database"],
+        ["45000", "10GB", "20000 GB", "5 Domain", "PHP MYSQL Database"]
+      ]
+    ],
+    ["h", "Send Your Enquiry"]
   ],
-  [
-   "h",
-   "Windows Plans"
+  "windows-plans": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Windows Plans"],
+    ["img", "/old/Gallery-linux-banner.png"],
+    [
+      "table",
+      [
+        ["INR", "Server Space", "Bandwidth Per Month", "Domains", "Support"],
+        [
+          "1860",
+          "20MB",
+          "1000 GB",
+          "1 Domain",
+          "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+        ],
+        [
+          "3500",
+          "100MB",
+          "2000 GB",
+          "1 Domain",
+          "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+        ],
+        [
+          "9000",
+          "500MB",
+          "3000 GB",
+          "1 Domain",
+          "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+        ],
+        [
+          "15000",
+          "1GB",
+          "4000 GB",
+          "1 Domain",
+          "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+        ],
+        [
+          "20000",
+          "4GB",
+          "10000 GB",
+          "2 Domain",
+          "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+        ],
+        [
+          "45000",
+          "10GB",
+          "20000 GB",
+          "5 Domain",
+          "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+        ]
+      ]
+    ],
+    ["h", "Send Your Enquiry"]
   ],
-  [
-   "img",
-   "/old/Gallery-linux-banner.png"
+  "Java-plans": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Java Plans"],
+    ["img", "/old/Gallery-linux-banner.png"],
+    [
+      "table",
+      [
+        ["INR", "Server Space", "Bandwidth Per Month", "Domains", "Support"],
+        [
+          "4999",
+          "300MB",
+          "1000 GB",
+          "1 Domain",
+          "JSP, Servlets MYSQL Database"
+        ],
+        ["8999", "1GB", "2000 GB", "1 Domain", "JSP, Servlets MYSQL Database"],
+        ["14999", "2GB", "3000 GB", "1 Domain", "JSP, Servlets MYSQL Database"],
+        ["18000", "3GB", "4000 GB", "1 Domain", "JSP, Servlets MYSQL Database"],
+        [
+          "20000",
+          "5GB",
+          "10000 GB",
+          "2 Domain",
+          "JSP, Servlets MYSQL Database"
+        ],
+        [
+          "45000",
+          "10GB",
+          "20000 GB",
+          "5 Domain",
+          "JSP, Servlets MYSQL Database"
+        ]
+      ]
+    ],
+    ["h", "Send Your Enquiry"]
   ],
-  [
-   "table",
-   [
+  "Dual-hosting-plans": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Dual Hosting Plans"],
+    ["img", "/old/Gallery-linux-banner.png"],
     [
-     "INR",
-     "Server Space",
-     "Bandwidth Per Month",
-     "Domains",
-     "Support"
+      "table",
+      [
+        ["INR", "Server Space", "Bandwidth Per Month", "Domains", "Support"],
+        [
+          "14000",
+          "2GB",
+          "1GB",
+          "1 Domain",
+          "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
+        ],
+        [
+          "18000",
+          "4GB",
+          "3GB",
+          "1 Domain",
+          "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
+        ],
+        [
+          "20000",
+          "6GB",
+          "5GB",
+          "2 Domain",
+          "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
+        ],
+        [
+          "25000",
+          "8GB",
+          "8GB",
+          "3 Domain",
+          "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
+        ],
+        [
+          "45000",
+          "15GB",
+          "15GB",
+          "8 Domain",
+          "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
+        ]
+      ]
     ],
+    ["h", "Send Your Enquiry"]
+  ],
+  "Corporate-plans": [
+    ["img", "/old/Gallery-home-web-hosting.jpg"],
+    ["h", "Corporate Plans"],
+    ["img", "/old/Gallery-linux-banner.png"],
     [
-     "1860",
-     "20MB",
-     "1000 GB",
-     "1 Domain",
-     "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+      "table",
+      [
+        ["INR", "Server Space", "Bandwidth Per Month", "Domains", "Support"],
+        ["1860", "20MB", "1000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["3500", "100MB", "2000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["9000", "500MB", "3000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["15000", "1GB", "4000 GB", "1 Domain", "PHP MYSQL Database"],
+        ["45000", "10GB", "20000 GB", "1 Domain", "PHP MYSQL Database"]
+      ]
     ],
+    ["h", "Send Your Enquiry"]
+  ],
+  "domain-registration": [
+    ["img", "/old/Gallery-internet-marketing.png"],
+    ["h", "Domain Registration"],
     [
-     "3500",
-     "100MB",
-     "2000 GB",
-     "1 Domain",
-     "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
-    ],
-    [
-     "9000",
-     "500MB",
-     "3000 GB",
-     "1 Domain",
-     "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
-    ],
-    [
-     "15000",
-     "1GB",
-     "4000 GB",
-     "1 Domain",
-     "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
-    ],
-    [
-     "20000",
-     "4GB",
-     "10000 GB",
-     "2 Domain",
-     "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
-    ],
-    [
-     "45000",
-     "10GB",
-     "20000 GB",
-     "5 Domain",
-     "ASP, ASP.NET,PHP ACCESS, MSSQL Support"
+      "p",
+      "Dev Genie Software is an Dev Genie IN domain registrar. Dev Genie Software is one of the fastest growing domain registrar in the world. With ZERO initial deposit domain reseller account, you can instantly setup a domain registration storefront and start selling domains instantly. Features such as sub-resellers, instant storefront setup and our aggressive pricing allows you to earn huge profit with your domain reseller account."
     ]
-   ]
   ],
-  [
-   "h",
-   "Send Your Enquiry"
+  "corporate-mailing-solutions": [
+    ["img", "/old/Gallery-email-icon.jpg"],
+    ["h", "Corporate Mailing solutions"],
+    ["img", "/old/Gallery-corporate-mail.png"],
+    [
+      "p",
+      "Biz Secure Corporate Email Solutions offers the best deal for corporate houses looking for faster and reliable email servers. Key features such as multi-admin facility for various branches, spam assassin, mail forwarding, centralized system admin facility makes this offer an automatic choice for your email problems."
+    ],
+    [
+      "p",
+      "XMail Tracâ„¢ is a comprehensive email tracking & compliance solution which allows you to keep track of mails that are sent or received in your domain name and perform a crucial mail retention function which is very vital for various compliance requirements. No matter how far your branches or employees are... you can keep track and archive all the mails that sent or received."
+    ],
+    [
+      "p",
+      "Centos Linux is the industry's most comprehensive suite of Linux solutions designed expressly for mission-critical enterprise computing and certified by top enterprise software vendors. It delivers the highest levels of reliability and value, coupling the innovation of open source technology and stability."
+    ],
+    [
+      "p",
+      "At Creations Infoway, our team intends doing exactly that. Every presentation is made with world standards of software engineering practices, following the entire life cycle of the project, interacting with the client on a continuous basis, seeking approvals at every stage, using state of the art multimedia products and design tools, flexible and scalable to various software media, compatible with web sites and the internet, easily trainable and usable by common users with 'drill down' approach for handling various audiences from CEOs to the basic staff."
+    ],
+    ["h", "Key Features"],
+    ["li", "4000 Mb of Centos Linux Enterprise disk space"],
+    ["li", "10000 Mb Bandwidth per Month"],
+    ["li", "50 Email Ids"],
+    ["li", "Anti-Spam and Anti-Virus Protection"],
+    ["li", "XMAIL Trac pre-installed"],
+    ["li", "10 MySql 5.0 Databases"],
+    ["li", "Fully brand -able Control Panel"]
   ]
- ],
- "Java-plans": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
-  ],
-  [
-   "h",
-   "Java Plans"
-  ],
-  [
-   "img",
-   "/old/Gallery-linux-banner.png"
-  ],
-  [
-   "table",
-   [
-    [
-     "INR",
-     "Server Space",
-     "Bandwidth Per Month",
-     "Domains",
-     "Support"
-    ],
-    [
-     "4999",
-     "300MB",
-     "1000 GB",
-     "1 Domain",
-     "JSP, Servlets MYSQL Database"
-    ],
-    [
-     "8999",
-     "1GB",
-     "2000 GB",
-     "1 Domain",
-     "JSP, Servlets MYSQL Database"
-    ],
-    [
-     "14999",
-     "2GB",
-     "3000 GB",
-     "1 Domain",
-     "JSP, Servlets MYSQL Database"
-    ],
-    [
-     "18000",
-     "3GB",
-     "4000 GB",
-     "1 Domain",
-     "JSP, Servlets MYSQL Database"
-    ],
-    [
-     "20000",
-     "5GB",
-     "10000 GB",
-     "2 Domain",
-     "JSP, Servlets MYSQL Database"
-    ],
-    [
-     "45000",
-     "10GB",
-     "20000 GB",
-     "5 Domain",
-     "JSP, Servlets MYSQL Database"
-    ]
-   ]
-  ],
-  [
-   "h",
-   "Send Your Enquiry"
-  ]
- ],
- "Dual-hosting-plans": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
-  ],
-  [
-   "h",
-   "Dual Hosting Plans"
-  ],
-  [
-   "img",
-   "/old/Gallery-linux-banner.png"
-  ],
-  [
-   "table",
-   [
-    [
-     "INR",
-     "Server Space",
-     "Bandwidth Per Month",
-     "Domains",
-     "Support"
-    ],
-    [
-     "14000",
-     "2GB",
-     "1GB",
-     "1 Domain",
-     "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
-    ],
-    [
-     "18000",
-     "4GB",
-     "3GB",
-     "1 Domain",
-     "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
-    ],
-    [
-     "20000",
-     "6GB",
-     "5GB",
-     "2 Domain",
-     "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
-    ],
-    [
-     "25000",
-     "8GB",
-     "8GB",
-     "3 Domain",
-     "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
-    ],
-    [
-     "45000",
-     "15GB",
-     "15GB",
-     "8 Domain",
-     "ASP / ASP.NET/PHP MS ACCESS / MSSQL / MYSQL"
-    ]
-   ]
-  ],
-  [
-   "h",
-   "Send Your Enquiry"
-  ]
- ],
- "Corporate-plans": [
-  [
-   "img",
-   "/old/Gallery-home-web-hosting.jpg"
-  ],
-  [
-   "h",
-   "Corporate Plans"
-  ],
-  [
-   "img",
-   "/old/Gallery-linux-banner.png"
-  ],
-  [
-   "table",
-   [
-    [
-     "INR",
-     "Server Space",
-     "Bandwidth Per Month",
-     "Domains",
-     "Support"
-    ],
-    [
-     "1860",
-     "20MB",
-     "1000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
-    ],
-    [
-     "3500",
-     "100MB",
-     "2000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
-    ],
-    [
-     "9000",
-     "500MB",
-     "3000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
-    ],
-    [
-     "15000",
-     "1GB",
-     "4000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
-    ],
-    [
-     "45000",
-     "10GB",
-     "20000 GB",
-     "1 Domain",
-     "PHP MYSQL Database"
-    ]
-   ]
-  ],
-  [
-   "h",
-   "Send Your Enquiry"
-  ]
- ],
- "domain-registration": [
-  [
-   "img",
-   "/old/Gallery-internet-marketing.png"
-  ],
-  [
-   "h",
-   "Domain Registration"
-  ],
-  [
-   "p",
-   "Dev Genie Software is an Dev Genie IN domain registrar. Dev Genie Software is one of the fastest growing domain registrar in the world. With ZERO initial deposit domain reseller account, you can instantly setup a domain registration storefront and start selling domains instantly. Features such as sub-resellers, instant storefront setup and our aggressive pricing allows you to earn huge profit with your domain reseller account."
-  ]
- ],
- "corporate-mailing-solutions": [
-  [
-   "img",
-   "/old/Gallery-email-icon.jpg"
-  ],
-  [
-   "h",
-   "Corporate Mailing solutions"
-  ],
-  [
-   "img",
-   "/old/Gallery-corporate-mail.png"
-  ],
-  [
-   "p",
-   "Biz Secure Corporate Email Solutions offers the best deal for corporate houses looking for faster and reliable email servers. Key features such as multi-admin facility for various branches, spam assassin, mail forwarding, centralized system admin facility makes this offer an automatic choice for your email problems."
-  ],
-  [
-   "p",
-   "XMail Tracâ„¢ is a comprehensive email tracking & compliance solution which allows you to keep track of mails that are sent or received in your domain name and perform a crucial mail retention function which is very vital for various compliance requirements. No matter how far your branches or employees are... you can keep track and archive all the mails that sent or received."
-  ],
-  [
-   "p",
-   "Centos Linux is the industry's most comprehensive suite of Linux solutions designed expressly for mission-critical enterprise computing and certified by top enterprise software vendors. It delivers the highest levels of reliability and value, coupling the innovation of open source technology and stability."
-  ],
-  [
-   "p",
-   "At Creations Infoway, our team intends doing exactly that. Every presentation is made with world standards of software engineering practices, following the entire life cycle of the project, interacting with the client on a continuous basis, seeking approvals at every stage, using state of the art multimedia products and design tools, flexible and scalable to various software media, compatible with web sites and the internet, easily trainable and usable by common users with 'drill down' approach for handling various audiences from CEOs to the basic staff."
-  ],
-  [
-   "h",
-   "Key Features"
-  ],
-  [
-   "li",
-   "4000 Mb of Centos Linux Enterprise disk space"
-  ],
-  [
-   "li",
-   "10000 Mb Bandwidth per Month"
-  ],
-  [
-   "li",
-   "50 Email Ids"
-  ],
-  [
-   "li",
-   "Anti-Spam and Anti-Virus Protection"
-  ],
-  [
-   "li",
-   "XMAIL Trac pre-installed"
-  ],
-  [
-   "li",
-   "10 MySql 5.0 Databases"
-  ],
-  [
-   "li",
-   "Fully brand -able Control Panel"
-  ]
- ]
 }

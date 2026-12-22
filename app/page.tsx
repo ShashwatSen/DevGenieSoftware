@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <section className="band py-24 lg:py-32">
-        <div aria-hidden className="absolute -right-40 -top-40 size-[36rem] rounded-full bg-[conic-gradient(#facc15,#ef4444,#7c3aed,#2563eb,#facc15)] opacity-40 blur-3xl" />
+        <div aria-hidden className="absolute -right-40 -top-40 size-[36rem] rounded-full bg-[radial-gradient(closest-side,rgb(250_204_21/.35),rgb(124_58_237/.25)_50%,transparent)]" />
         <div className="wrap relative">
           <h1 className="max-w-3xl text-4xl font-bold sm:text-6xl">{company.tagline}</h1>
           <p className="mt-6 max-w-xl text-lg text-slate-700 dark:text-slate-300">Software, websites, hosting and ERP products for schools, construction companies, hotels and more. Building since 2001.</p>
